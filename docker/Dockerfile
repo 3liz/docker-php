@@ -37,14 +37,12 @@ RUN set -eux; \
     php${PHP_VERSION}-sqlite3 \
     php${PHP_VERSION}-xml \
     php${PHP_VERSION}-zip \
-    ; if [ "$PHP_VERSION" != "8.6" ]; then apt install -y \
-        php${PHP_VERSION}-yaml \
-        php${PHP_VERSION}-uuid \
-        php${PHP_VERSION}-redis \
-        php${PHP_VERSION}-imap \
-        php${PHP_VERSION}-memcache \
-        php${PHP_VERSION}-memcached \
-    ; fi \
+    php${PHP_VERSION}-yaml \
+    php${PHP_VERSION}-uuid \
+    php${PHP_VERSION}-redis \
+    php${PHP_VERSION}-imap \
+    php${PHP_VERSION}-memcache \
+    php${PHP_VERSION}-memcached \
     ; \
     rm -rf /var/lib/apt/lists/*;
 
