@@ -1,6 +1,11 @@
 CHANGELOG
 ==========
 
+1.10.4 - 2026-12-15
+--------------------
+
+Enable missing extension into the PHP 8.6 images.
+
 1.10.3 - 2026-11-19
 -------------------
 
